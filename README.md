@@ -22,7 +22,8 @@
 
 ###
 
-<p align="left">- 5 years in the army <br>- 📚 graduated<br></p>
+<p align="left">- 5 years in the army <br>- 📚 holds a degree in Systems Analysis and Development
+<br></p>
 
 ###
 
