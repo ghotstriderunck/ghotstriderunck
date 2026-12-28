@@ -22,7 +22,7 @@
 
 ###
 
-<p align="left">- 5 years in the army <br>- 📚 studied ...<br></p>
+<p align="left">- 5 years in the army <br>- 📚 graduated<br></p>
 
 ###
 
